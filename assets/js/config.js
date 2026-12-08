@@ -9,8 +9,8 @@ window.MAXSYS_CONFIG = {
 
   /* ── Contact details ─────────────────────────────────────────────────── */
   contact: {
-    phone: "+966547727535", // e.g. "+966500000000"
-    whatsapp: "966547727535", // e.g. "966500000000"  (country code + number, no "+" or spaces)
+    phone: "+201014194537", // e.g. "+966500000000"
+    whatsapp: "201014194537", // e.g. "966500000000"  (country code + number, no "+" or spaces)
     email: "info@digital-marketing-proo.com", // e.g. "info@yourdomain.com"
     address: { ar: "الرياض، المملكة العربية السعودية", en: "Riyadh, Saudi Arabia" },
     hours:   { ar: "", en: "" },   // e.g. { ar: "الأحد – الخميس: 9 ص – 6 م", en: "Sun – Thu: 9 AM – 6 PM" }
@@ -23,12 +23,12 @@ window.MAXSYS_CONFIG = {
 
   /* ── Social media: paste the full profile link. Empty = hidden. ───────── */
   social: {
-    facebook: "",       // e.g. "https://www.facebook.com/yourpage"
-    instagram: "",
-    youtube: "",        // e.g. "https://www.youtube.com/@yourchannel"
+    facebook: "https://web.facebook.com/profile.php?id=61553920524111",       // e.g. "https://www.facebook.com/yourpage"
+    instagram: "https://www.instagram.com/digitalmarketingpr_25/",
+    youtube: "https://www.youtube.com/@digital_marketing26-b5q",        // e.g. "https://www.youtube.com/@yourchannel"
     linkedin: "",
-    tiktok: "",
-    snapchat: ""        // e.g. "https://www.snapchat.com/add/yourname"
+    tiktok: "https://www.tiktok.com/@digitalmarketingbro1",
+    snapchat: "https://profile.snapchat.com/3883be58-d2ac-4add-a1c2-cd80f9189ae6/profiles/523e5c5b-588e-462c-a068-1aa008071609/details/public-stories?ref_aid=2f5af32f-f9f2-45bc-9a25-d5649a1ba6b1"        // e.g. "https://www.snapchat.com/add/yourname"
   },
 
   /* ── Analytics (loaded ONLY after the visitor accepts cookies) ────────── */
